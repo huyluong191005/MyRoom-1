@@ -58,3 +58,9 @@ dependencyManagement {
 tasks.named('test') {
 	useJUnitPlatform()
 }
+
+// Pass Firebase credentials to the application when running via Gradle
+bootRun {
+	// Use forward slashes to avoid escaping backslashes in Windows paths
+	environment "GOOGLE_APPLICATION_CREDENTIALS", "D:/keys/myroom-auth-test-2c793-firebase-adminsdk-fbsvc-68bfb0d25a.json"
+}

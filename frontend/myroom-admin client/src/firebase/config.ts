@@ -13,5 +13,11 @@ const firebaseConfig = {
 
 const firebaseApp = initializeApp(firebaseConfig);
 
+// DEBUG: print firebase config at runtime to verify env variables
+try {
+  // eslint-disable-next-line no-console
+  console.log("[myroom-admin client] Firebase config:", firebaseConfig);
+} catch (e) {}
+
 export const auth = getAuth(firebaseApp);
 export default firebaseApp;

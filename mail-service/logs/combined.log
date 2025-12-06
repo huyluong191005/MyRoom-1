@@ -1,3 +1,9 @@
 {"level":"info","message":"Kafka consumer started successfully","service":"mail-service"}
 {"level":"info","message":"mail-service is running at http://localhost:8089","service":"mail-service"}
 {"level":"info","message":"Server is ready to take our messages!","service":"mail-service"}
+{"level":"info","message":"Kafka consumer started successfully","service":"mail-service"}
+{"level":"info","message":"mail-service is running at http://localhost:8089","service":"mail-service"}
+{"code":"ESOCKET","command":"CONN","level":"error","message":"Error occurred while starting the mail server:  self-signed certificate in certificate chain","service":"mail-service","stack":"Error: self-signed certificate in certificate chain\n    at TLSSocket.onConnectSecure (node:_tls_wrap:1679:34)\n    at TLSSocket.emit (node:events:518:28)\n    at TLSSocket.emit (node:domain:489:12)\n    at TLSSocket._finishInit (node:_tls_wrap:1078:8)\n    at TLSWrap.ssl.onhandshakedone (node:_tls_wrap:864:12)"}
+{"level":"info","message":"Kafka consumer started successfully","service":"mail-service"}
+{"level":"info","message":"mail-service is running at http://localhost:8089","service":"mail-service"}
+{"code":"ESOCKET","command":"CONN","level":"error","message":"Error occurred while starting the mail server:  self-signed certificate in certificate chain","service":"mail-service","stack":"Error: self-signed certificate in certificate chain\n    at TLSSocket.onConnectSecure (node:_tls_wrap:1679:34)\n    at TLSSocket.emit (node:events:518:28)\n    at TLSSocket.emit (node:domain:489:12)\n    at TLSSocket._finishInit (node:_tls_wrap:1078:8)\n    at TLSWrap.ssl.onhandshakedone (node:_tls_wrap:864:12)"}

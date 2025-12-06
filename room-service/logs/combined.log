@@ -1576,3 +1576,77 @@
 {"bookingStatus":"AVAILABLE","level":"info","message":"The query is: ","organizationId":"692ab2e4e8f8d781960ebacf","service":"room-service"}
 {"level":"info","message":"Fetching rooms count","service":"room-service"}
 {"level":"info","message":"Fetched rooms count: 3","service":"room-service"}
+{"level":"info","message":"Trying to connect MongoDB...","service":"room-service"}
+{"level":"info","message":"Redis client connected to redis://localhost:6379","service":"room-service"}
+{"level":"info","message":"Successfully connected to MongoDB","service":"room-service"}
+{"level":"info","message":"room-service is running at http://localhost:8086","service":"room-service"}
+{"level":"info","message":"Trying to connect MongoDB...","service":"room-service"}
+{"level":"error","message":"Redis client error: Connection timeout","service":"room-service"}
+{"level":"info","message":"Redis client connected to redis://localhost:6379","service":"room-service"}
+{"level":"info","message":"Successfully connected to MongoDB","service":"room-service"}
+{"level":"info","message":"room-service is running at http://localhost:8086","service":"room-service"}
+{"level":"info","message":"Received get all room request","service":"room-service"}
+{"adults":"1","availableDates":"{\"startDate\":{\"operator\":\"GREATER_THAN_OR_EQUAL\",\"startDate\":\"2025-12-06T04:02:03.247Z\"},\"endDate\":{\"operator\":\"LESS_THAN_OR_EQUAL\",\"endDate\":\"2025-12-07T04:02:03.247Z\"}}","bookingStatus":"AVAILABLE","capacity":"{\"operator\":\"GREATER_THAN_OR_EQUAL\",\"capacity\":1}","children":"0","level":"info","message":"The query is: ","service":"room-service"}
+{"availableDates.endDate":{"$lte":"2025-12-07T04:02:03.247Z"},"availableDates.startDate":{"$gte":"2025-12-06T04:02:03.247Z"},"bookingStatus":"AVAILABLE","capacity":{"$gte":1},"level":"info","message":"Getting all rooms the for query: ","service":"room-service"}
+{"level":"info","message":"Fetched all rooms successfully!","service":"room-service"}
+{"level":"info","message":"Received get all room request","service":"room-service"}
+{"bookingStatus":"AVAILABLE","city":"Hanoi","level":"info","message":"The query is: ","service":"room-service"}
+{"bookingStatus":"AVAILABLE","city":"Hanoi","level":"info","message":"Getting all rooms the for query: ","service":"room-service"}
+{"level":"info","message":"Fetched all rooms successfully!","service":"room-service"}
+{"level":"info","message":"Received get all room request","service":"room-service"}
+{"bookingStatus":"AVAILABLE","city":"Hanoi","level":"info","message":"The query is: ","service":"room-service"}
+{"bookingStatus":"AVAILABLE","city":"Hanoi","level":"info","message":"Getting all rooms the for query: ","service":"room-service"}
+{"level":"info","message":"Fetched all rooms successfully!","service":"room-service"}
+{"level":"info","message":"Received get all room request","service":"room-service"}
+{"bookingStatus":"AVAILABLE","city":"Hanoi","level":"info","message":"The query is: ","service":"room-service"}
+{"bookingStatus":"AVAILABLE","city":"Hanoi","level":"info","message":"Getting all rooms the for query: ","service":"room-service"}
+{"level":"info","message":"Fetched all rooms successfully!","service":"room-service"}
+{"level":"info","message":"Received get all room request","service":"room-service"}
+{"adults":"1","availableDates":"{\"startDate\":{\"operator\":\"GREATER_THAN_OR_EQUAL\",\"startDate\":\"2025-12-06T04:09:53.054Z\"},\"endDate\":{\"operator\":\"LESS_THAN_OR_EQUAL\",\"endDate\":\"2025-12-07T04:09:53.054Z\"}}","bookingStatus":"AVAILABLE","capacity":"{\"operator\":\"GREATER_THAN_OR_EQUAL\",\"capacity\":1}","children":"0","city":"Hanoi","level":"info","message":"The query is: ","service":"room-service"}
+{"availableDates.endDate":{"$lte":"2025-12-07T04:09:53.054Z"},"availableDates.startDate":{"$gte":"2025-12-06T04:09:53.054Z"},"bookingStatus":"AVAILABLE","capacity":{"$gte":1},"city":"Hanoi","level":"info","message":"Getting all rooms the for query: ","service":"room-service"}
+{"level":"info","message":"Fetched all rooms successfully!","service":"room-service"}
+{"level":"info","message":"Received get all room request","service":"room-service"}
+{"bookingStatus":"AVAILABLE","city":"Hanoi","level":"info","message":"The query is: ","service":"room-service"}
+{"bookingStatus":"AVAILABLE","city":"Hanoi","level":"info","message":"Getting all rooms the for query: ","service":"room-service"}
+{"level":"info","message":"Fetched all rooms successfully!","service":"room-service"}
+{"level":"info","message":"Received get all room request","service":"room-service"}
+{"amenities":"[%22Free Wifi%22]","bookingStatus":"AVAILABLE","city":"Hanoi","level":"info","message":"The query is: ","service":"room-service"}
+{"amenities":{"$all":["Free Wifi"]},"bookingStatus":"AVAILABLE","city":"Hanoi","level":"info","message":"Getting all rooms the for query: ","service":"room-service"}
+{"level":"info","message":"Fetched all rooms successfully!","service":"room-service"}
+{"level":"info","message":"Received get all room request","service":"room-service"}
+{"amenities":"[%22Free Wifi%22]","bookingStatus":"AVAILABLE","city":"Hanoi","features":"[%22Free parking%22]","level":"info","message":"The query is: ","service":"room-service"}
+{"amenities":{"$all":["Free Wifi"]},"bookingStatus":"AVAILABLE","city":"Hanoi","features":{"$all":["Free parking"]},"level":"info","message":"Getting all rooms the for query: ","service":"room-service"}
+{"level":"info","message":"Fetched all rooms successfully!","service":"room-service"}
+{"level":"info","message":"Received get all room request","service":"room-service"}
+{"amenities":"[%22Free Wifi%22]","bookingStatus":"AVAILABLE","city":"Hanoi","features":"[%22Free parking%22]","level":"info","message":"The query is: ","rating":"%7B%22rating%22:%7B%22operator%22:%22GREATER_THAN_OR_EQUAL%22,%22rating%22:3%7D%7D","service":"room-service"}
+{"amenities":{"$all":["Free Wifi"]},"bookingStatus":"AVAILABLE","city":"Hanoi","features":{"$all":["Free parking"]},"level":"info","message":"Getting all rooms the for query: ","rating.rating":{"$gte":3},"service":"room-service"}
+{"level":"info","message":"Fetched all rooms successfully!","service":"room-service"}
+{"level":"info","message":"Received get all room request","service":"room-service"}
+{"adults":"1","amenities":"[%22Free Wifi%22]","availableDates":"%7B%22startDate%22:%7B%22operator%22:%22GREATER_THAN_OR_EQUAL%22,%22startDate%22:%222025-12-06T04:10:16.603Z%22%7D,%22endDate%22:%7B%22operator%22:%22LESS_THAN_OR_EQUAL%22,%22endDate%22:%222025-12-07T04:10:16.603Z%22%7D%7D","bookingStatus":"AVAILABLE","capacity":"%7B%22operator%22:%22GREATER_THAN_OR_EQUAL%22,%22capacity%22:1%7D","children":"0","city":"Hanoi","features":"[%22Free parking%22]","level":"info","message":"The query is: ","rating":"%7B%22rating%22:%7B%22operator%22:%22GREATER_THAN_OR_EQUAL%22,%22rating%22:3%7D%7D","service":"room-service"}
+{"amenities":{"$all":["Free Wifi"]},"availableDates.endDate":{"$lte":"2025-12-07T04:10:16.603Z"},"availableDates.startDate":{"$gte":"2025-12-06T04:10:16.603Z"},"bookingStatus":"AVAILABLE","capacity":{"$gte":1},"city":"Hanoi","features":{"$all":["Free parking"]},"level":"info","message":"Getting all rooms the for query: ","rating.rating":{"$gte":3},"service":"room-service"}
+{"level":"info","message":"Fetched all rooms successfully!","service":"room-service"}
+{"level":"info","message":"Received get all room request","service":"room-service"}
+{"adults":"1","amenities":"[%22Free Wifi%22]","availableDates":"%7B%22startDate%22:%7B%22operator%22:%22GREATER_THAN_OR_EQUAL%22,%22startDate%22:%222025-12-06T04:10:16.603Z%22%7D,%22endDate%22:%7B%22operator%22:%22LESS_THAN_OR_EQUAL%22,%22endDate%22:%222025-12-07T04:10:16.603Z%22%7D%7D","bookingStatus":"AVAILABLE","capacity":"%7B%22operator%22:%22GREATER_THAN_OR_EQUAL%22,%22capacity%22:1%7D","children":"0","city":"Hanoi","features":"[%22Free parking%22]","level":"info","message":"The query is: ","rating":"%7B%22rating%22:%7B%22operator%22:%22GREATER_THAN_OR_EQUAL%22,%22rating%22:3%7D%7D","service":"room-service"}
+{"amenities":{"$all":["Free Wifi"]},"availableDates.endDate":{"$lte":"2025-12-07T04:10:16.603Z"},"availableDates.startDate":{"$gte":"2025-12-06T04:10:16.603Z"},"bookingStatus":"AVAILABLE","capacity":{"$gte":1},"city":"Hanoi","features":{"$all":["Free parking"]},"level":"info","message":"Getting all rooms the for query: ","rating.rating":{"$gte":3},"service":"room-service"}
+{"level":"info","message":"Fetched all rooms successfully!","service":"room-service"}
+{"level":"info","message":"Received get all room request","service":"room-service"}
+{"adults":"1","amenities":"[%22Free Wifi%22]","availableDates":"%7B%22startDate%22:%7B%22operator%22:%22GREATER_THAN_OR_EQUAL%22,%22startDate%22:%222025-12-06T04:10:16.603Z%22%7D,%22endDate%22:%7B%22operator%22:%22LESS_THAN_OR_EQUAL%22,%22endDate%22:%222025-12-07T04:10:16.603Z%22%7D%7D","bookingStatus":"AVAILABLE","capacity":"%7B%22operator%22:%22GREATER_THAN_OR_EQUAL%22,%22capacity%22:1%7D","children":"0","city":"Hanoi","features":"[%22Free parking%22]","level":"info","message":"The query is: ","rating":"%7B%22rating%22:%7B%22operator%22:%22GREATER_THAN_OR_EQUAL%22,%22rating%22:3%7D%7D","service":"room-service"}
+{"amenities":{"$all":["Free Wifi"]},"availableDates.endDate":{"$lte":"2025-12-07T04:10:16.603Z"},"availableDates.startDate":{"$gte":"2025-12-06T04:10:16.603Z"},"bookingStatus":"AVAILABLE","capacity":{"$gte":1},"city":"Hanoi","features":{"$all":["Free parking"]},"level":"info","message":"Getting all rooms the for query: ","rating.rating":{"$gte":3},"service":"room-service"}
+{"level":"info","message":"Fetched all rooms successfully!","service":"room-service"}
+{"level":"info","message":"Received get all room request","service":"room-service"}
+{"adults":"1","amenities":"[%22Free Wifi%22]","availableDates":"%7B%22startDate%22:%7B%22operator%22:%22GREATER_THAN_OR_EQUAL%22,%22startDate%22:%222025-12-06T04:10:16.603Z%22%7D,%22endDate%22:%7B%22operator%22:%22LESS_THAN_OR_EQUAL%22,%22endDate%22:%222025-12-07T04:10:16.603Z%22%7D%7D","bookingStatus":"AVAILABLE","capacity":"%7B%22operator%22:%22GREATER_THAN_OR_EQUAL%22,%22capacity%22:1%7D","children":"0","city":"Hanoi","features":"[%22Free parking%22]","level":"info","message":"The query is: ","rating":"%7B%22rating%22:%7B%22operator%22:%22GREATER_THAN_OR_EQUAL%22,%22rating%22:3%7D%7D","service":"room-service"}
+{"amenities":{"$all":["Free Wifi"]},"availableDates.endDate":{"$lte":"2025-12-07T04:10:16.603Z"},"availableDates.startDate":{"$gte":"2025-12-06T04:10:16.603Z"},"bookingStatus":"AVAILABLE","capacity":{"$gte":1},"city":"Hanoi","features":{"$all":["Free parking"]},"level":"info","message":"Getting all rooms the for query: ","rating.rating":{"$gte":3},"service":"room-service"}
+{"level":"info","message":"Fetched all rooms successfully!","service":"room-service"}
+{"level":"info","message":"Received get all room request","service":"room-service"}
+{"adults":"1","amenities":"[%22Free Wifi%22]","availableDates":"%7B%22startDate%22:%7B%22operator%22:%22GREATER_THAN_OR_EQUAL%22,%22startDate%22:%222025-12-06T04:10:16.603Z%22%7D,%22endDate%22:%7B%22operator%22:%22LESS_THAN_OR_EQUAL%22,%22endDate%22:%222025-12-07T04:10:16.603Z%22%7D%7D","bookingStatus":"AVAILABLE","capacity":"%7B%22operator%22:%22GREATER_THAN_OR_EQUAL%22,%22capacity%22:1%7D","children":"0","city":"Hanoi","features":"[%22Free parking%22]","level":"info","message":"The query is: ","rating":"%7B%22rating%22:%7B%22operator%22:%22GREATER_THAN_OR_EQUAL%22,%22rating%22:3%7D%7D","service":"room-service"}
+{"amenities":{"$all":["Free Wifi"]},"availableDates.endDate":{"$lte":"2025-12-07T04:10:16.603Z"},"availableDates.startDate":{"$gte":"2025-12-06T04:10:16.603Z"},"bookingStatus":"AVAILABLE","capacity":{"$gte":1},"city":"Hanoi","features":{"$all":["Free parking"]},"level":"info","message":"Getting all rooms the for query: ","rating.rating":{"$gte":3},"service":"room-service"}
+{"level":"info","message":"Fetched all rooms successfully!","service":"room-service"}
+{"level":"info","message":"Received get all room request","service":"room-service"}
+{"adults":"1","amenities":"[%22Free Wifi%22]","availableDates":"%7B%22startDate%22:%7B%22operator%22:%22GREATER_THAN_OR_EQUAL%22,%22startDate%22:%222025-12-06T04:10:16.603Z%22%7D,%22endDate%22:%7B%22operator%22:%22LESS_THAN_OR_EQUAL%22,%22endDate%22:%222025-12-07T04:10:16.603Z%22%7D%7D","bookingStatus":"AVAILABLE","capacity":"%7B%22operator%22:%22GREATER_THAN_OR_EQUAL%22,%22capacity%22:1%7D","children":"0","city":"Hanoi","features":"[%22Free parking%22]","level":"info","message":"The query is: ","rating":"%7B%22rating%22:%7B%22operator%22:%22GREATER_THAN_OR_EQUAL%22,%22rating%22:3%7D%7D","service":"room-service"}
+{"amenities":{"$all":["Free Wifi"]},"availableDates.endDate":{"$lte":"2025-12-07T04:10:16.603Z"},"availableDates.startDate":{"$gte":"2025-12-06T04:10:16.603Z"},"bookingStatus":"AVAILABLE","capacity":{"$gte":1},"city":"Hanoi","features":{"$all":["Free parking"]},"level":"info","message":"Getting all rooms the for query: ","rating.rating":{"$gte":3},"service":"room-service"}
+{"level":"info","message":"Fetched all rooms successfully!","service":"room-service"}
+{"level":"info","message":"Trying to connect MongoDB...","service":"room-service"}
+{"level":"info","message":"Redis client connected to redis://localhost:6379","service":"room-service"}
+{"level":"info","message":"Successfully connected to MongoDB","service":"room-service"}
+{"level":"info","message":"room-service is running at http://localhost:8086","service":"room-service"}
+{"level":"error","message":"Error occured during starting the eureka client: AggregateError","service":"room-service"}
